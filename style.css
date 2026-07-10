@@ -80,3 +80,64 @@ body.page-tomo {
 .back-link:hover {
   background: #ddd;
 }
+
+html.locked body > *:not(.auth-overlay) {
+  visibility: hidden;
+}
+
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 9999;
+}
+
+.auth-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  width: min(90vw, 320px);
+}
+
+.auth-title {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  background: #3bb54a;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  filter: brightness(0.95);
+}
+
+.auth-error {
+  margin: 0;
+  font-size: 14px;
+  color: #e74c3c;
+}
